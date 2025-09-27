@@ -1,0 +1,20 @@
+import math
+def f():
+    a = []
+    for i in range(-50, 51, 5):
+        x = i / 10
+        if x <= 0:
+            y = (x**3 * math.sin(x))/((math.sin(abs(x))) + (math.cos(abs(x))))
+            a.append((x, y))
+        elif x < 1 and x > 0:
+            y = (math.asin(x)) ** (math.acos(x))
+            a.append((x, y))
+        elif x >= 1:
+            y = x ** math.log10(x)
+            a.append((x, y))
+    return a
+
+t = f()
+print('x         y')
+for x, y in t:
+    print(x,'    ', y)
